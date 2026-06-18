@@ -1,0 +1,4 @@
+- **PhD, Systems Monitoring and Environmental Risk Management** — University of Genoa
+- **Master's Degree, Computer Engineering (110/110)** — University of Genoa
+- **Bachelor's Degree, Computer Engineering (104/110)** — University of Genoa
+- **Languages:** Italian (Native), English (Professional proficiency)
